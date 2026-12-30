@@ -27,14 +27,16 @@ Python 기본 문법 및 프로그램 구현 실습 기록
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 01. **자료형** | String, Dictionary, Set | [`2-2 문자형.py`](chapter2/2-2%20%EB%AC%B8%EC%9E%90%ED%98%95.py), [`2-3.py`](chapter2/2-3.py), [`2-4.py`](chapter2/2-4.py) |
-| 02. **제어문** | if, while, break | [`3-1.py`](chapter%203/3-1.py) |
-| 03. **파일 입출력** | File I/O, readlines | [`sys1.py`](chapter%204/sys1.py) |
-| 04. **클래스 상속** | Class, Method, Inheritance | [`5-1.py`](chapter5/5-1.py) |
-| 05. **메모장 구현** | Command Line Arguments, File I/O | [`6-1.py`](chapter6/6-1.py) |
-| 06. **함수 확장** | Closure, Decorator | [`6-2.py`](chapter6/6-2.py) |
-| 07. **반복자** | Iterable, Iterator, StopIteration | [`7-2.py`](chapter7/7-2.py) |
-| 08. **정규표현식** | Pattern, Search, Substitution | [`8-1.py`](chapter8/8-1.py), [`8-2.py`](chapter8/8-2.py) |
+| 01. **자료형** | String, Dictionary, Set | `2-2 문자형.py`, `2-3.py`, `2-4.py` |
+| 02. **제어문** | if, while, break | `3-1.py` |
+| 03. **파일 입출력** | File I/O, readlines | `sys1.py` |
+| 04. **클래스 상속** | Class, Method, Inheritance | `5-1.py` |
+| 05. **메모장 구현** | Command Line Arguments, File I/O | `6-1.py` |
+| 06. **함수 확장** | Closure, Decorator | `6-2.py` |
+| 07. **반복자** | Iterable, Iterator, StopIteration | `7-2.py` |
+| 08. **정규표현식** | Pattern, Search, Substitution | `8-1.py`, `8-2.py` |
+
+실습 코드 · [2장](chapter2/) · [3장](chapter%203/) · [4장](chapter%204/) · [5장](chapter5/) · [6장](chapter6/) · [7장](chapter7/) · [8장](chapter8/) · [모듈](mymod/)
 
 ## 04. References
 
